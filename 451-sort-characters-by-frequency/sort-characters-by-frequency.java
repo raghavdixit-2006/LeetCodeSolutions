@@ -15,13 +15,13 @@ class Solution {
         for(char ch : map.keySet()){
             pq.offer(ch);
         }
-        String str = "";
+        StringBuilder sb = new StringBuilder();
         while(!pq.isEmpty()){
             char ch = pq.poll();
             for(int j = 0; j < map.get(ch); j++){
-                str += ch;
+                sb.append(ch);
             }
         }
-        return str;
+        return sb.toString();
     }
 }
